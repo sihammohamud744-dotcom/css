@@ -1,0 +1,49 @@
+h1 {
+border-style: solid;
+/* border-radius: 20px; */
+border-color: aqua; 
+border-width: 15px;
+
+border-top-color: black;
+border-bottom-color: purple;
+border-left-color: rgb(181, 27, 27);
+border-top-color: black;
+
+border-radius: 20px;
+
+}
+
+p {
+    /* border-style: groove; */
+}
+
+div {
+    border-style: dashed;
+ }
+
+ span {
+    border-style: double;
+ }
+ /* body {
+    background-color: orange;
+ } */
+
+/* p { */
+/* margin: 30px;
+background-color: yellowgreen;
+border: 1px solid red;
+outline-style: dashed;
+outline-color: aqua;
+outline-offset: 20px;
+
+} */
+
+p {
+    /* outline-style: solid;
+    outline-color: blue;
+    outline-width: 16px;
+    outline-offset: 5px; */
+    outline: red solid 10px;
+    
+
+}

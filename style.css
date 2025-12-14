@@ -1,0 +1,14 @@
+*{
+        color: rgb(85, 0, 255);
+        font-size: 30px;
+        text-transform: uppercase;
+      }
+      body {
+        background-color: rgb(206, 188, 188);
+      }
+
+      h1 {
+        text-align: center;
+        color: blanchedalmond;
+        font-size: 50px;
+      }

@@ -1,0 +1,32 @@
+h1 {
+    border: 20px solid red;
+text-align: center;
+text-decoration: underline;
+
+}
+
+h2 {
+    border: 23px solid yellow;
+    outline: 20px solid rgb(233, 44, 255);
+text-align: left;
+text-decoration: overline;
+text-transform: capitalize;
+text-indent: ;
+
+}  
+
+
+p {
+    text-indent: 30px;
+    letter-spacing: 3px;
+    line-height: 2;
+    word-spacing: 10px;
+    white-space: normmal;
+
+}
+
+h3 {
+
+    text-shadow: 10px 8px 2px gray;
+}
+
